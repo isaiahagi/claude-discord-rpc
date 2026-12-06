@@ -1,0 +1,16 @@
+{
+  "name": "claude-discord-rpc",
+  "version": "1.0.0",
+  "description": "Discord Rich Presence for Claude Code: live activity, model, effort, context and cost.",
+  "type": "module",
+  "private": true,
+  "bin": { "claude-rpc": "src/cli.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/cli.mjs start",
+    "preview": "node src/cli.mjs preview",
+    "doctor": "node src/cli.mjs doctor",
+    "test": "node --test \"test/*.test.mjs\"",
+    "icons": "python tools/make_icons.py"
+  }
+}

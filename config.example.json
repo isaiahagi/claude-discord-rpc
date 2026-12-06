@@ -1,0 +1,26 @@
+{
+  "clientId": "1554354928758030377",
+  "name": "claude",
+  "activityType": "watching",
+  "configVersion": 2,
+  "smallImage": "rotate",
+  "badgeRotateSeconds": 20,
+  "timer": "session",
+  "assets": {
+    "baseUrl": "",
+    "version": 1,
+    "overrides": {}
+  },
+  "privacy": {
+    "showTitle": true,
+    "showCost": true,
+    "privateFolders": [],
+    "privateTitle": "A private project"
+  },
+  "allTimeOffsetUsd": 0,
+  "buttons": [],
+  "idle": {
+    "sleepAfterMinutes": 5,
+    "clearAfterMinutes": 30
+  }
+}
